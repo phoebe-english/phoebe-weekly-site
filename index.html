@@ -327,7 +327,7 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
   <section class="sub" id="subscribe">
     <h2>每週六，新的一期寄到你的信箱</h2>
     <p class="lead">留個 email 就好。出刊當天寄一封信給你，沒有廣告，隨時可以退訂。</p>
-    <p class="sub-count">已經有 <b id="sub-n">196</b> 位讀者訂閱</p>
+    <p class="sub-count">已經有 <b id="sub-n">215</b> 位讀者訂閱</p>
     <script>/* SUB_LIVE：打開首頁時向工作站問最新訂閱人數；問不到就保留上面的數字 */
     (function(){try{fetch('https://phoebe-english-tutoring.vercel.app/api/weekly/subs').then(function(r){return r.ok?r.json():null}).then(function(d){var n=d&&d.count;if(typeof n==='number'&&n>0){var el=document.getElementById('sub-n');if(el)el.textContent=n;}}).catch(function(){});}catch(e){}})();</script>
     <form class="sub-form" id="sub-form" method="POST" target="ml-frame" action="https://assets.mailerlite.com/jsonp/2689086/forms/200576955428374169/subscribe">
