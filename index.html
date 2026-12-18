@@ -8,7 +8,7 @@
 <meta property="og:title" content="菲比小週報">
 <meta property="og:description" content="每週六出刊。每週三則世界新聞，三種難度，中英文都有。免費，不用註冊。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="/img/cover-2026-12-12.jpg">
+<meta property="og:image" content="/img/cover-2026-12-19.jpg">
 <meta name="robots" content="index,follow">
 <style>
 /* 菲比通用手感（phoebe-web-feel） */
@@ -240,43 +240,67 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
   section{margin-top:80px}
 }
 @media (min-width:720px) and (max-width:959px){ .issue{grid-template-columns:minmax(0,360px) 1fr} }
+.pw-mark{font-weight:800;font-size:20px;color:var(--brand);letter-spacing:.02em;display:flex;flex-direction:column;line-height:1.15}.pw-mark small{font-size:10px;font-weight:700;letter-spacing:.22em;color:var(--ink2)}
+
+.eds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ed{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.ed img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+.ed b{font-size:18px;color:var(--brand-dark);margin-top:6px}
+.ed span{font-size:14px;color:var(--ink2)}
+.ed .btn{min-height:46px;padding:0 14px;font-size:16px;margin-top:6px;text-decoration:none}
+@media(max-width:640px){.eds{grid-template-columns:1fr}.ed img{max-width:320px;margin:0 auto}}
+
+.pick{margin-top:8px}
+.pick-h{font-size:17px;font-weight:700;color:var(--brand-dark);margin:0 0 12px;text-align:center}
+.pick-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pick-row .btn{flex-direction:column;min-height:64px;padding:8px 6px;text-decoration:none;line-height:1.25}
+.pick-row .btn b{font-size:17px}.pick-row .btn span{font-size:12.5px;color:var(--ink2);font-weight:500}
+.ed .d{color:var(--ink);font-size:15px;line-height:1.6}
 </style>
 <!--PWA_V1--><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/img/icon180.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/icon192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="小週報"><meta name="theme-color" content="#FFF9EF"><!--/PWA_V1--></head>
 <body>
 <div class="wrap">
 
   <div class="topbar">
-    <img src="/img/logo.png" alt="菲比英文" width="700" height="168">
+    <span class="pw-mark">菲比小週報<small>PHOEBE WEEKLY</small></span>
     <a class="ig" href="https://www.instagram.com/phoebe.weekly/" target="_blank" rel="noopener">IG ＠phoebe.weekly</a>
   </div>
 
   <div class="top">
   <header class="hero">
     <p class="kicker">菲比小週報 · PHOEBE WEEKLY</p>
-    <h1>每週六<br>陪孩子<em>讀世界</em></h1>
-    <p class="lead">每週三則世界新聞，每則都有三種難度，中英文都有。<br>孩子讀得下去的那一種，就是對的那一種。</p>
+    <h1>一週三次<br>陪孩子<em>讀世界</em></h1>
+    <p class="lead">同一週三則新聞，探索、冒險、思考三種深度，印出來給孩子看，不用手機。<br>孩子讀得下去的那一種，就是對的那一種。</p>
     <div class="cta">
-      <a class="btn" href="/2026-12-12/">讀第 13 期</a>
-      <a class="btn ghost" href="#subscribe">免費訂閱</a>
+      <a class="btn" href="/2026-12-19/">讀這週的</a>
+      <a class="btn ghost" href="#print">印列印版</a>
     </div>
-    <p class="runline">已經出到第 <b id="issue-count">13</b> 期，每週六沒有斷過．不用註冊</p>
+    <p class="runline">週六思考、週二探索、週四冒險．不用註冊<b id="issue-count" hidden>14</b></p>
   </header>
+
+  <section class="pick" id="print">
+    <p class="pick-h">這週的列印版，挑孩子那一版直接印</p>
+    <div class="pick-row">
+      <a class="btn ghost" href="/2026-12-19/print/explore.pdf" download><b>探索版</b><span>Pre-A1｜低年級</span></a>
+      <a class="btn ghost" href="/2026-12-19/print/adventure.pdf" download><b>冒險版</b><span>A1｜中高年級</span></a>
+      <a class="btn ghost" href="/2026-12-19/print/think.pdf" download><b>思考版</b><span>A2｜國中生</span></a>
+    </div>
+  </section>
 
   <section>
     <div class="issue">
-      <div class="pic"><img src="/img/cover-2026-12-12.jpg" alt="菲比小週報第 13 期封面" width="760" height="760"></div>
+      <div class="pic"><img src="/img/cover-2026-12-19.jpg" alt="菲比小週報第 14 期封面" width="760" height="760"></div>
       <div class="body">
         <span class="flag">最新一期</span>
-        <h3>第 13 期</h3>
-        <p class="date">2026 / 12 / 12（六）</p>
+        <h3>第 14 期</h3>
+        <p class="date">2026 / 12 / 19（六）</p>
         <ul class="stories">
-          <li><span class="tag">Science</span><span class="t">一張照片裡，裝得下 3 億顆星星？</span></li>
-          <li><span class="tag">World</span><span class="t">一頓晚餐的菜單，為什麼 2 月就要開始想？</span></li>
-          <li><span class="tag">Taiwan</span><span class="t">第一靶就沒中，他怎麼追回來？</span></li>
-          <li><span class="tag">Phoebe</span><span class="t">Yes, it is. 可以縮成 Yes, it's. 嗎？</span></li>
-          <li><span class="tag">Phoebe</span><span class="t">在市集買東西，英文只要三句？</span></li>
+          <li><span class="tag">Science</span><span class="t">比一枚硬幣還輕的新哺乳動物</span></li>
+          <li><span class="tag">World</span><span class="t">新歐元鈔票上有小鳥</span></li>
+          <li><span class="tag">Taiwan</span><span class="t">先輸一盤，再拿世界冠軍</span></li>
+          <li><span class="tag">Phoebe</span><span class="t">聽到 Merry Christmas，要回 You too 還是 Me too？</span></li>
         </ul>
-        <a class="btn" href="/2026-12-12/">閱讀這一期</a>
+        <a class="btn" href="/2026-12-19/">閱讀這一期</a>
       </div>
     </div>
   </section>
@@ -284,22 +308,20 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
 
   <section>
     <h2 class="sec-h">同一件事，三種寫法</h2>
-    <p class="sec-p">這是第 13 期的第一段。按一下換難度——資訊量一樣，只差在句子長度和用字。</p>
-    <div class="taste">
-      <div class="levels" role="group" aria-label="選擇難度">
-        <button type="button" data-lv="1" aria-pressed="true">簡易</button>
-        <button type="button" data-lv="2" aria-pressed="false">中等</button>
-        <button type="button" data-lv="3" aria-pressed="false">進階</button>
-      </div>
-      <p class="taste-body" id="taste-body"></p>
-      <p class="note">每一期都有這三種版本，英文版也有，還可以點朗讀。</p>
+    <p class="sec-p">同一週的三則新聞，寫成三種深度。挑孩子讀得下去的那一版，印出來就能讀。</p>
+    <div class="eds">
+      <div class="ed"><img src="/2026-12-19/print/explore-front.jpg" alt="探索版正面預覽"><b>探索版 Ollie</b><span>Pre-A1｜低年級</span><span class="d">每句英文下面都有中文，大人唸一句，孩子跟一句。</span></div>
+      <div class="ed"><img src="/2026-12-19/print/adventure-front.jpg" alt="冒險版正面預覽"><b>冒險版 Emma</b><span>A1｜中高年級</span><span class="d">短短的段落，自己讀完三則新聞。</span></div>
+      <div class="ed"><img src="/2026-12-19/print/think-front.jpg" alt="思考版正面預覽"><b>思考版 Ivy</b><span>A2｜國中生</span><span class="d">像真的新聞，讀完說說自己的想法。</span></div>
     </div>
+    <p class="note" style="border-top:0;padding-top:0">每一版都是一張 A4 雙面，家裡印或超商印都可以，黑白也看得清楚。</p>
   </section>
 
   <section>
     <h2 class="sec-h">一期裡面有什麼</h2>
+    <p class="sec-p">三則新聞，三種深度，每週一句真的用得到。</p>
     <div class="what">
-      <div><span class="n">1</span><b>三則世界新聞</b><span>每週三則，每則三種難度</span></div>
+      <div><span class="n">1</span><b>三則世界新聞</b><span>同一週三則，寫成三種深度</span></div>
       <div><span class="n">2</span><b>每週一句</b><span>生活裡真的用得到的英文問答</span></div>
       <div><span class="n">3</span><b>單字與小測驗</b><span>從本期文章挑出來的六個字</span></div>
       <div><span class="n">4</span><b>遊戲與小任務</b><span>一個遊戲，一個在家就能做的活動</span></div>
@@ -309,6 +331,7 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
   <section>
     <h2 class="sec-h">往期</h2>
     <ol class="issues">
+      <li><a href="/2026-12-19/"><span class="n">第 14 期</span><span class="h">比一枚硬幣還輕的新哺乳動物</span><span class="d">12 / 19</span></a></li>
       <li><a href="/2026-12-12/"><span class="n">第 13 期</span><span class="h">一張照片裡，裝得下 3 億顆星星？</span><span class="d">12 / 12</span></a></li>
           <li><a href="/2026-12-05/"><span class="n">第 12 期</span><span class="h">這座橋不給人走，是給誰走的？</span><span class="d">12 / 05</span></a></li>
           <li><a href="/2026-11-28/"><span class="n">第 11 期</span><span class="h">這位鋼琴家，有 53 根手指？</span><span class="d">11 / 28</span></a></li>
@@ -326,9 +349,9 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
   </section>
 
   <section class="sub" id="subscribe">
-    <h2>每週六，新的一期寄到你的信箱</h2>
-    <p class="lead">留個 email 就好。出刊當天寄一封信給你，沒有廣告，隨時可以退訂。</p>
-    <p class="sub-count">已經有 <b id="sub-n">237</b> 位讀者訂閱</p>
+    <h2>每週六早上，列印版寄到你的信箱</h2>
+    <p class="lead">留個 email 就好。一週一封，附三版列印檔，隨時退訂。</p>
+    <p class="sub-count" style="display:none">已經有 <b id="sub-n">246</b> 位讀者訂閱</p>
     <script>/* SUB_LIVE：打開首頁時向工作站問最新訂閱人數；問不到就保留上面的數字 */
     (function(){try{fetch('https://phoebe-english-tutoring.vercel.app/api/weekly/subs').then(function(r){return r.ok?r.json():null}).then(function(d){var n=d&&d.count;if(typeof n==='number'&&n>0){var el=document.getElementById('sub-n');if(el)el.textContent=n;}}).catch(function(){});}catch(e){}})();</script>
     <form class="sub-form" id="sub-form" method="POST" target="ml-frame" action="https://assets.mailerlite.com/jsonp/2689086/forms/200576955428374169/subscribe">
@@ -356,10 +379,9 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
   </section>
 
   <footer>
-    <img src="/img/logo.png" alt="菲比英文" width="700" height="168">
-    <p>菲比英文 Phoebe English｜台南．五個校區</p>
+    <p><b>菲比小週報 PHOEBE WEEKLY</b></p>
     <p>Read the world. Learn English.</p>
-    <p>有想看的主題或發現錯字，到菲比英文粉專私訊告訴我們。</p>
+    <p>有想看的主題或發現錯字，IG 私訊 @phoebe.weekly 告訴我們。</p>
   </footer>
 
 </div>
