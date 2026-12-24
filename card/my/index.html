@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的名片</title>
+<meta name="apple-mobile-web-app-title" content="我的名片">
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:28px 24px;background:#E3F1F8;color:#26343D;font:18px/1.7 -apple-system,"PingFang TC",sans-serif}
+img{width:128px;height:128px;border-radius:28px}
+h1{font-size:26px}
+ol{padding-left:1.4em;max-width:320px}
+a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;background:#2F6F91;color:#fff;font-weight:700;font-size:20px;text-align:center;text-decoration:none}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<img src="icon.png" alt="">
+<h1>我的名片</h1>
+<ol id="setup">
+<li>按瀏覽器的分享鈕（方框加向上箭頭）</li>
+<li>選「加入主畫面」</li>
+<li>按「加入」</li>
+</ol>
+<a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>傳名片</a>
+<script>
+// 第一次開是安裝說明；從主畫面圖示打開（網址帶 go=1）顯示「傳名片」，按了才會開 LINE（自動跳轉在 iPhone 上可能開成網頁版登入）
+const u=new URL(location.href);
+if(u.searchParams.has('go')||navigator.standalone){
+  document.getElementById('setup').hidden=true;
+  document.getElementById('go').hidden=false;
+}else{
+  history.replaceState(null,'',location.pathname+'?go=1');
+}
+</script>
+</body>
+</html>
