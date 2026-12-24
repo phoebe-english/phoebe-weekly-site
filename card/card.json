@@ -1,0 +1,521 @@
+{
+ "type": "flex",
+ "altText": "菲比英文 Phoebe 老師的電子名片",
+ "contents": {
+  "type": "carousel",
+  "contents": [
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/phoebe-1.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "Phoebe 老師",
+      "uri": "https://phoebe-english-tutoring.vercel.app/news"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "Phoebe 老師",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "菲比英文負責人／英文老師\n專長：拉分、衝榜單\n\n我們做了很多有的沒的事，目的就是讓孩子們在莫名其妙中學英文，看見更寬廣的世界。",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#2F6F91",
+       "action": {
+        "type": "uri",
+        "label": "關於我",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "關於我",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "分享名片",
+        "uri": "https://liff.line.me/2013400794-K95FlpAn"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "分享名片",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#24566F"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/phoebe-2.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "菲比英文",
+      "uri": "https://phoebe-english-tutoring.vercel.app/news"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比英文",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "我在台南的五間英文補習班，從小班陪到高三。\n\n核心理念只有一個：啟發學習動機。先有興趣，再談學習。",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#2F6F91",
+       "action": {
+        "type": "uri",
+        "label": "菲比官網",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "菲比官網",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "英檢專區",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news/exams"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "英檢專區",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#24566F"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/phoebe-3.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "有的沒的活動",
+      "uri": "https://phoebe-english-tutoring.vercel.app/news"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "有的沒的活動",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "聖誕博覽會、孔廟導覽、海外遊學、解謎探險、小老闆市集，都是我們帶孩子做過的事。\n\n這個寒假是偵探學院，1/21 – 2/3。",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#2F6F91",
+       "action": {
+        "type": "uri",
+        "label": "看冬令營",
+        "uri": "https://phoebe-english-tutoring.vercel.app/camp"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "看冬令營",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/phoebe-4.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "菲比歷險記",
+      "uri": "https://phoebe-english-tutoring.vercel.app/news"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比歷險記",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "我們自己做的英文單字遊戲。\n\n跟著 Emma、Ivy、Ollie 環遊世界，一關一關把單字學起來。",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#2F6F91",
+       "action": {
+        "type": "uri",
+        "label": "玩玩看",
+        "uri": "https://phoebe-world.vercel.app"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "玩玩看",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/phoebe-5.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "很高興認識你",
+      "uri": "https://phoebe-english-tutoring.vercel.app/news"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "很高興認識你",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "想聊教育、聊合作，或是孩子的英文，都歡迎找我。\n\n孩子要上課，選離家最近的分校加 LINE：",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "12px",
+         "paddingAll": "12px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "仁德",
+          "uri": "https://lin.ee/qKKhTw7"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "仁德",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#24566F"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "12px",
+         "paddingAll": "12px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "歸仁",
+          "uri": "https://lin.ee/rh3tW64"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "歸仁",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#24566F"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "12px",
+         "paddingAll": "12px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "崇善",
+          "uri": "https://lin.ee/zdcaKiD"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "崇善",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#24566F"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "12px",
+         "paddingAll": "12px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "崇明",
+          "uri": "https://lin.ee/p8b6dZF"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "崇明",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#24566F"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "12px",
+         "paddingAll": "12px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "勝利",
+          "uri": "https://lin.ee/n0yyE7a"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "勝利",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#24566F"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
