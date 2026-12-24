@@ -15,7 +15,9 @@ img{width:128px;height:128px;border-radius:28px}
 h1{font-size:26px}
 ol{padding-left:1.4em;max-width:320px}
 a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;background:#2F6F91;color:#fff;font-weight:700;font-size:20px;text-align:center;text-decoration:none}
-[hidden]{display:none}
+button{width:100%;max-width:320px;padding:16px;border:0;border-radius:12px;background:#fff;color:#24566F;font:inherit;font-weight:700;font-size:20px}
+#qr{width:168px;height:168px;border-radius:12px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -26,16 +28,24 @@ a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;backg
 <li>選「加入主畫面」</li>
 <li>按「加入」</li>
 </ol>
-<a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>傳名片</a>
+<a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>LINE 傳送</a>
+<button id="more" hidden>其他方式</button>
+<img id="qr" src="qr.png" alt="老闆名片 QR Code" hidden>
 <script>
-// 第一次開是安裝說明；從主畫面圖示打開（網址帶 go=1）顯示「傳名片」，按了才會開 LINE（自動跳轉在 iPhone 上可能開成網頁版登入）
+// 第一次開是安裝說明；從主畫面圖示打開（網址帶 go=1）顯示傳送按鈕，按了才會開 LINE（自動跳轉在 iPhone 上可能開成網頁版登入）
 const u=new URL(location.href);
 if(u.searchParams.has('go')||navigator.standalone){
   document.getElementById('setup').hidden=true;
-  document.getElementById('go').hidden=false;
+  for(const i of ['go','more','qr'])document.getElementById(i).hidden=false;
 }else{
   history.replaceState(null,'',location.pathname+'?go=1');
 }
+// 其他方式：叫出手機的分享選單（IG、郵件、訊息、AirDrop）；不支援時改成複製連結
+const more=document.getElementById('more'),card=new URL('../hi/',location.href).href;
+more.onclick=async()=>{
+  if(navigator.share){try{await navigator.share({title:'Phoebe Lin｜林亭孜',url:card})}catch(e){}return}
+  try{await navigator.clipboard.writeText(card);more.textContent='連結已複製'}catch(e){location.href=card}
+};
 </script>
 </body>
 </html>
