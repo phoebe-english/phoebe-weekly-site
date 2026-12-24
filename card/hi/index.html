@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoebe Lin｜林亭孜</title>
+<meta name="description" content="教育創業家・Founder & CEO of Phoebe English">
+<meta property="og:title" content="Phoebe Lin｜林亭孜">
+<meta property="og:description" content="教育創業家・Empowering People Through Education.">
+<meta property="og:image" content="https://phoebe-weekly.netlify.app/card/lin-1.jpg">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../my/icon.png"><link rel="apple-touch-icon" href="../my/icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px 0;background:#D5E8F1;color:#26343D;font-family:-apple-system,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+#r{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(16px,calc(50vw - 170px));scrollbar-width:none}
+#r::-webkit-scrollbar{display:none}
+article{flex:none;width:min(340px,calc(100vw - 44px));display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;scroll-snap-align:center}
+article img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.b{flex:1;padding:18px 18px 14px}
+h2{font-size:21px;margin-bottom:8px}
+.b p{white-space:pre-line;font-size:16px;line-height:1.6;color:#4B5A64}
+a{display:block;margin:0 14px 14px;padding:13px;border-radius:12px;background:#2F6F91;color:#fff;font-size:17px;font-weight:700;text-align:center;text-decoration:none}
+#d{display:flex;justify-content:center;gap:8px}
+#d i{width:8px;height:8px;border-radius:50%;background:#9FBCCB}
+#d i.on{background:#2F6F91}
+#c{width:min(340px,calc(100vw - 44px));margin:0 auto}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="r"></main>
+<div id="d" aria-hidden="true"></div>
+<a id="c" hidden></a>
+<script>
+// 聯絡按鈕：填好文字和網址就會出現在最下面，留空不顯示
+const CONTACT={label:'',url:''};
+const r=document.getElementById('r'),d=document.getElementById('d');
+fetch('../card.json').then(x=>x.json()).then(m=>{
+  for(const b of m.contents.contents){
+    const a=document.createElement('article'),i=new Image(),t=document.createElement('div'),h=document.createElement('h2'),p=document.createElement('p');
+    i.src=b.hero.url.replace(/^.*\/card\//,'../');i.alt='';
+    h.textContent=b.body.contents[0].text;p.textContent=b.body.contents[1].text;
+    t.className='b';t.append(h,p);a.append(i,t);
+    for(const f of b.footer.contents)for(const k of f.layout==='horizontal'?f.contents:[f]){
+      const l=document.createElement('a');l.href=k.action.uri;l.textContent=k.action.label;a.append(l);
+    }
+    r.append(a);d.append(document.createElement('i'));
+  }
+  const mark=()=>{const c=r.scrollLeft+r.clientWidth/2;let n=0,min=1e9;[...r.children].forEach((e,j)=>{const x=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(x<min){min=x;n=j}});[...d.children].forEach((e,j)=>e.classList.toggle('on',j===n))};
+  r.addEventListener('scroll',mark,{passive:true});mark();
+}).catch(()=>{r.textContent='名片暫時打不開，請重新整理'});
+if(CONTACT.url){const c=document.getElementById('c');c.textContent=CONTACT.label;c.href=CONTACT.url;c.hidden=false}
+</script>
+</body>
+</html>
