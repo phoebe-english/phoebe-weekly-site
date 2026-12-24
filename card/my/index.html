@@ -15,7 +15,9 @@ img{width:128px;height:128px;border-radius:28px}
 h1{font-size:26px}
 ol{padding-left:1.4em;max-width:320px}
 a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;background:#2F6F91;color:#fff;font-weight:700;font-size:20px;text-align:center;text-decoration:none}
-button{width:100%;max-width:320px;padding:16px;border:0;border-radius:12px;background:#fff;color:#24566F;font:inherit;font-weight:700;font-size:20px}
+#ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:320px}
+#ways>*{width:auto;padding:16px 8px;border:0;border-radius:12px;background:#fff;color:#24566F;font:inherit;font-weight:700;font-size:20px;text-align:center}
+#tip{font-size:16px;font-weight:700}
 #qr{width:168px;height:168px;border-radius:12px}
 [hidden]{display:none!important}
 </style>
@@ -29,22 +31,34 @@ button{width:100%;max-width:320px;padding:16px;border:0;border-radius:12px;backg
 <li>按「加入」</li>
 </ol>
 <a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>LINE 傳送</a>
-<button id="more" hidden>其他方式</button>
+<div id="ways" hidden>
+<button id="ig">IG</button>
+<a id="mail">郵件</a>
+<a id="sms">簡訊</a>
+<button id="more">更多</button>
+</div>
+<p id="tip" role="status" hidden>連結已複製，到 IG 對話貼上</p>
 <img id="qr" src="qr.png" alt="老闆名片 QR Code" hidden>
 <script>
 // 第一次開是安裝說明；從主畫面圖示打開（網址帶 go=1）顯示傳送按鈕，按了才會開 LINE（自動跳轉在 iPhone 上可能開成網頁版登入）
 const u=new URL(location.href);
 if(u.searchParams.has('go')||navigator.standalone){
   document.getElementById('setup').hidden=true;
-  for(const i of ['go','more','qr'])document.getElementById(i).hidden=false;
+  for(const i of ['go','ways','qr'])document.getElementById(i).hidden=false;
 }else{
   history.replaceState(null,'',location.pathname+'?go=1');
 }
-// 其他方式：叫出手機的分享選單（IG、郵件、訊息、AirDrop）；不支援時改成複製連結
-const more=document.getElementById('more'),card=new URL('../hi/',location.href).href;
-more.onclick=async()=>{
+const $=i=>document.getElementById(i),card=new URL('../hi/',location.href).href;
+const hello='你好，我是 Phoebe（林亭孜），這是我的名片：\n'+card;
+$('mail').href='mailto:?subject='+encodeURIComponent('Phoebe Lin｜林亭孜 的名片')+'&body='+encodeURIComponent(hello);
+$('sms').href='sms:?&body='+encodeURIComponent(hello);
+const copy=async()=>{try{await navigator.clipboard.writeText(card);return true}catch(e){return false}};
+// IG 不開放自動帶入文字：先複製連結，再打開 IG 私訊
+$('ig').onclick=async()=>{if(await copy())$('tip').hidden=false;setTimeout(()=>location.href='https://www.instagram.com/direct/inbox/',900)};
+// 更多：手機的分享選單（AirDrop、Messenger 等）
+$('more').onclick=async()=>{
   if(navigator.share){try{await navigator.share({title:'Phoebe Lin｜林亭孜',url:card})}catch(e){}return}
-  try{await navigator.clipboard.writeText(card);more.textContent='連結已複製'}catch(e){location.href=card}
+  if(await copy())$('more').textContent='已複製';
 };
 </script>
 </body>
