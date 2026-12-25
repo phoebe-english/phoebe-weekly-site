@@ -27,7 +27,7 @@
       },
       {
        "type": "text",
-       "text": "核心理念只有一個：啟發學習動機。\n\n先有興趣，再談學習，帶著菲寶看世界。\n\n邁入第九年，服務超過 2000 個家庭。",
+       "text": "先有興趣，再談學習，帶著菲寶看世界。\n\n從小班到高三，菲比都在！\n邁入第九年，服務超過 2000 個家庭。",
        "wrap": true,
        "size": "sm",
        "color": "#4D5B64",
@@ -56,106 +56,8 @@
        "color": "#E3F1F8",
        "action": {
         "type": "uri",
-        "label": "轉傳給朋友",
-        "uri": "https://liff.line.me/2013400794-K95FlpAn?c=school"
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "bubble",
-    "hero": {
-     "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n2.jpg",
-     "size": "full",
-     "aspectRatio": "1:1",
-     "aspectMode": "cover"
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "contents": [
-      {
-       "type": "text",
-       "text": "先有興趣，再談學習",
-       "wrap": true,
-       "weight": "bold",
-       "size": "lg",
-       "color": "#26323A"
-      },
-      {
-       "type": "text",
-       "text": "夏令營、孔廟導覽、海外遊學、小老闆理財營、公益市集。\n\n我們辦很多活動，讓孩子在玩的時候用上英文，也找到自己的強項。",
-       "wrap": true,
-       "size": "sm",
-       "color": "#4D5B64",
-       "margin": "md"
-      }
-     ]
-    },
-    "footer": {
-     "type": "box",
-     "layout": "vertical",
-     "spacing": "sm",
-     "contents": [
-      {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "看活動影片",
+        "label": "活動影片",
         "uri": "https://phoebe-weekly.netlify.app/card/activities/"
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "bubble",
-    "hero": {
-     "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n3.jpg",
-     "size": "full",
-     "aspectRatio": "1:1",
-     "aspectMode": "cover"
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "contents": [
-      {
-       "type": "text",
-       "text": "從小班到高三，菲比都在！",
-       "wrap": true,
-       "weight": "bold",
-       "size": "lg",
-       "color": "#26323A"
-      },
-      {
-       "type": "text",
-       "text": "進班前先做能力檢測，再安排適合的班。\n\n上課以外還有無限量輔導，卡關就來問。",
-       "wrap": true,
-       "size": "sm",
-       "color": "#4D5B64",
-       "margin": "md"
-      }
-     ]
-    },
-    "footer": {
-     "type": "box",
-     "layout": "vertical",
-     "spacing": "sm",
-     "contents": [
-      {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "英檢專區",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/exams"
        }
       },
       {
@@ -164,8 +66,8 @@
        "color": "#E3F1F8",
        "action": {
         "type": "uri",
-        "label": "資優專區",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/gifted"
+        "label": "轉傳給朋友",
+        "uri": "https://liff.line.me/2013400794-K95FlpAn?c=school"
        }
       }
      ]
@@ -751,65 +653,6 @@
         "type": "uri",
         "label": "看新班活動",
         "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
-       }
-      }
-     ]
-    }
-   },
-   {
-    "type": "bubble",
-    "hero": {
-     "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n9.jpg",
-     "size": "full",
-     "aspectRatio": "1:1",
-     "aspectMode": "cover"
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "contents": [
-      {
-       "type": "text",
-       "text": "在家也能用的英文資源",
-       "wrap": true,
-       "weight": "bold",
-       "size": "lg",
-       "color": "#26323A"
-      },
-      {
-       "type": "text",
-       "text": "菲比小週報：每週三則新聞，有三種難度，可以印出來讀。\n\n菲比歷險記：邊玩邊記單字的網頁遊戲。\n\n都不用錢，歡迎分享。",
-       "wrap": true,
-       "size": "sm",
-       "color": "#4D5B64",
-       "margin": "md"
-      }
-     ]
-    },
-    "footer": {
-     "type": "box",
-     "layout": "vertical",
-     "spacing": "sm",
-     "contents": [
-      {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "看小週報",
-        "uri": "https://phoebe-weekly.netlify.app"
-       }
-      },
-      {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "玩歷險記",
-        "uri": "https://phoebe-world.vercel.app"
        }
       }
      ]
