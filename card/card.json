@@ -81,6 +81,78 @@
     "size": "mega",
     "hero": {
      "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/lin-video.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover",
+     "action": {
+      "type": "uri",
+      "label": "一路走來的 20 年",
+      "uri": "https://phoebe-weekly.netlify.app/card/video/"
+     }
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "18px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "一路走來的 20 年",
+       "weight": "bold",
+       "size": "xl",
+       "color": "#26343D",
+       "wrap": true
+      },
+      {
+       "type": "text",
+       "text": "46 秒，看我從第一線老師走到五間分校。\n\n2013 首屆最佳教師\n2018 菲比英文誕生\n2023 全英孔廟導覽大使\n2026 五間分校・900+ 家庭",
+       "size": "sm",
+       "color": "#5A6872",
+       "wrap": true,
+       "lineSpacing": "5px"
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "paddingAll": "14px",
+     "paddingTop": "0px",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "12px",
+       "paddingAll": "12px",
+       "backgroundColor": "#2F6F91",
+       "action": {
+        "type": "uri",
+        "label": "看影片",
+        "uri": "https://phoebe-weekly.netlify.app/card/video/"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "看影片",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "hero": {
+     "type": "image",
      "url": "https://phoebe-weekly.netlify.app/card/lin-2.jpg",
      "size": "full",
      "aspectRatio": "1:1",
@@ -210,78 +282,6 @@
         {
          "type": "text",
          "text": "菲比官網",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "type": "bubble",
-    "size": "mega",
-    "hero": {
-     "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-4.jpg",
-     "size": "full",
-     "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "我專注的事",
-      "uri": "https://phoebe-english-tutoring.vercel.app/news"
-     }
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
-     "contents": [
-      {
-       "type": "text",
-       "text": "我專注的事",
-       "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
-       "wrap": true
-      },
-      {
-       "type": "text",
-       "text": "教育創業｜英語教育\n課程研發與師資培訓\n組織經營與管理\n公益與社會影響力",
-       "size": "sm",
-       "color": "#5A6872",
-       "wrap": true,
-       "lineSpacing": "5px"
-      }
-     ]
-    },
-    "footer": {
-     "type": "box",
-     "layout": "vertical",
-     "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
-     "contents": [
-      {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
-       "action": {
-        "type": "uri",
-        "label": "近期活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "近期活動",
          "align": "center",
          "weight": "bold",
          "size": "md",
