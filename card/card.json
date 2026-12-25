@@ -1,45 +1,37 @@
 {
  "type": "flex",
- "altText": "Phoebe Lin｜林亭孜 的電子名片",
+ "altText": "Phoebe Lin｜林亭孜 的名片",
  "contents": {
   "type": "carousel",
   "contents": [
    {
     "type": "bubble",
-    "size": "mega",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-1.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/hi/card-1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "Phoebe Lin｜林亭孜",
-      "uri": "https://phoebe-english-tutoring.vercel.app/news"
-     }
+     "aspectMode": "cover"
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
      "contents": [
       {
        "type": "text",
        "text": "Phoebe Lin｜林亭孜",
        "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
+       "size": "lg",
+       "color": "#26323A",
        "wrap": true
       },
       {
        "type": "text",
-       "text": "教育創業家\nFounder & CEO of Phoebe English\n\n超過 20 年英語教學經驗，從第一間教室的老師，一路走到多校經營。",
+       "text": "教育創業家\nFounder & CEO of Phoebe English\n\n超過 20 年英語教學經驗，我始終相信：孩子有了學習動機，就會自己往前走。",
        "size": "sm",
-       "color": "#5A6872",
+       "color": "#4D5B64",
        "wrap": true,
-       "lineSpacing": "5px"
+       "margin": "md"
       }
      ]
     },
@@ -47,71 +39,48 @@
      "type": "box",
      "layout": "vertical",
      "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
      "contents": [
       {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
        "action": {
         "type": "uri",
         "label": "分享名片",
         "uri": "https://liff.line.me/2013400794-K95FlpAn"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "分享名片",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
+       }
       }
      ]
     }
    },
    {
     "type": "bubble",
-    "size": "mega",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-video.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/hi/card-2.jpg",
      "size": "full",
      "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "一路走來的 20 年",
-      "uri": "https://phoebe-weekly.netlify.app/card/video/"
-     }
+     "aspectMode": "cover"
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
      "contents": [
       {
        "type": "text",
        "text": "一路走來的 20 年",
        "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
+       "size": "lg",
+       "color": "#26323A",
        "wrap": true
       },
       {
        "type": "text",
-       "text": "46 秒，看我從第一線老師走到五間分校。\n\n2013 首屆最佳教師\n2018 菲比英文誕生\n2023 全英孔廟導覽大使\n2026 五間分校・900+ 家庭",
+       "text": "53 秒，看我為什麼熱愛教書。\n\n2013 首屆最佳教師\n2018 菲比英文誕生\n2023 全英孔廟導覽大使\n2026 好書好物公益市集",
        "size": "sm",
-       "color": "#5A6872",
+       "color": "#4D5B64",
        "wrap": true,
-       "lineSpacing": "5px"
+       "margin": "md"
       }
      ]
     },
@@ -119,71 +88,48 @@
      "type": "box",
      "layout": "vertical",
      "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
      "contents": [
       {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
        "action": {
         "type": "uri",
         "label": "看影片",
         "uri": "https://phoebe-weekly.netlify.app/card/video/"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "看影片",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
+       }
       }
      ]
     }
    },
    {
     "type": "bubble",
-    "size": "mega",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-2.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/hi/card-3.jpg",
      "size": "full",
      "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "我相信的教育",
-      "uri": "https://phoebe-english-tutoring.vercel.app/news"
-     }
+     "aspectMode": "cover"
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
      "contents": [
       {
        "type": "text",
        "text": "我相信的教育",
        "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
+       "size": "lg",
+       "color": "#26323A",
        "wrap": true
       },
       {
        "type": "text",
-       "text": "教育不只是學會多少單字、考出多少分數，而是讓孩子找到學習的理由，建立自信，有勇氣把所學用在真實生活中。\n\n敢學、敢說、敢於探索。",
+       "text": "跨界合作的雙語職業探索夏令營、全英孔廟導覽、海外遊學、讀劇學英文、小老闆理財營、好書好物公益市集。\n\n讓孩子在真實世界，找到學習的理由。",
        "size": "sm",
-       "color": "#5A6872",
+       "color": "#4D5B64",
        "wrap": true,
-       "lineSpacing": "5px"
+       "margin": "md"
       }
      ]
     },
@@ -191,71 +137,58 @@
      "type": "box",
      "layout": "vertical",
      "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
      "contents": [
       {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "看歷年活動影片",
+        "uri": "https://phoebe-weekly.netlify.app/card/activities/"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
        "action": {
         "type": "uri",
         "label": "菲比歷險記",
         "uri": "https://phoebe-world.vercel.app"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "菲比歷險記",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
+       }
       }
      ]
     }
    },
    {
     "type": "bubble",
-    "size": "mega",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-3.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/hi/card-4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "我創立的菲比英文",
-      "uri": "https://phoebe-english-tutoring.vercel.app/news"
-     }
+     "aspectMode": "cover"
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
      "contents": [
       {
        "type": "text",
-       "text": "我創立的菲比英文",
+       "text": "菲比英文的教學特色",
        "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
+       "size": "lg",
+       "color": "#26323A",
        "wrap": true
       },
       {
        "type": "text",
-       "text": "2018 年創立，以「啟發學習動機」為核心理念，持續發展英語教育、課程研發、師資培訓與教育管理系統。",
+       "text": "以「啟發學習動機」為核心，帶孩子走進職業現場、走向世界，用五感探索，敢開口、有自信，把英文用在生活裡。\n\n3–18 歲全英文課程，服務 900+ 個家庭。",
        "size": "sm",
-       "color": "#5A6872",
+       "color": "#4D5B64",
        "wrap": true,
-       "lineSpacing": "5px"
+       "margin": "md"
       }
      ]
     },
@@ -263,71 +196,48 @@
      "type": "box",
      "layout": "vertical",
      "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
      "contents": [
       {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
        "action": {
         "type": "uri",
         "label": "菲比官網",
         "uri": "https://phoebe-english-tutoring.vercel.app/news"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "菲比官網",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
+       }
       }
      ]
     }
    },
    {
     "type": "bubble",
-    "size": "mega",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/lin-5.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/hi/card-5.jpg",
      "size": "full",
      "aspectRatio": "1:1",
-     "aspectMode": "cover",
-     "action": {
-      "type": "uri",
-      "label": "一起讓教育走出教室",
-      "uri": "https://phoebe-english-tutoring.vercel.app/news"
-     }
+     "aspectMode": "cover"
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "spacing": "md",
-     "paddingAll": "18px",
      "contents": [
       {
        "type": "text",
        "text": "一起讓教育走出教室",
        "weight": "bold",
-       "size": "xl",
-       "color": "#26343D",
+       "size": "lg",
+       "color": "#26323A",
        "wrap": true
       },
       {
        "type": "text",
        "text": "我熱衷於創業交流、跨領域合作與公益活動，希望連結企業、教育與社會資源，讓孩子有更多可能。\n\n很高興認識你，期待有機會合作。",
        "size": "sm",
-       "color": "#5A6872",
+       "color": "#4D5B64",
        "wrap": true,
-       "lineSpacing": "5px"
+       "margin": "md"
       }
      ]
     },
@@ -335,31 +245,16 @@
      "type": "box",
      "layout": "vertical",
      "spacing": "sm",
-     "paddingAll": "14px",
-     "paddingTop": "0px",
      "contents": [
       {
-       "type": "box",
-       "layout": "vertical",
-       "flex": 1,
-       "cornerRadius": "12px",
-       "paddingAll": "12px",
-       "backgroundColor": "#2F6F91",
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
        "action": {
         "type": "uri",
         "label": "分享名片",
         "uri": "https://liff.line.me/2013400794-K95FlpAn"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "分享名片",
-         "align": "center",
-         "weight": "bold",
-         "size": "md",
-         "color": "#FFFFFF"
-        }
-       ]
+       }
       }
      ]
     }
