@@ -20,17 +20,26 @@ a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;backg
 #tip{font-size:16px;font-weight:700}
 #qr{width:168px;height:168px;border-radius:12px}
 [hidden]{display:none!important}
+#pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:320px}
+#pick button{padding:8px 8px 12px;border:3px solid transparent;border-radius:16px;background:#fff;color:#24566F;font:inherit;font-weight:700;line-height:1.3;opacity:.62}
+#pick button[aria-pressed=true]{border-color:#2F6F91;opacity:1}
+#pick img{width:100%;height:auto;aspect-ratio:1;border-radius:9px;display:block;margin-bottom:8px}
+body.on{gap:16px;justify-content:flex-start;padding-top:max(28px,env(safe-area-inset-top))}body.on>#icon,body.on>h1{display:none}
 </style>
 </head>
 <body>
-<img src="icon.png" alt="">
+<img id="icon" src="icon.png" alt="">
 <h1>我的名片</h1>
 <ol id="setup">
 <li>按瀏覽器的分享鈕（方框加向上箭頭）</li>
 <li>選「加入主畫面」</li>
 <li>按「加入」</li>
 </ol>
-<a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>LINE 傳送</a>
+<div id="pick" hidden>
+<button data-c="me" aria-pressed="true"><img src="../hi/card-1.jpg" alt="">我的名片</button>
+<button data-c="school" aria-pressed="false"><img src="../school/p1.jpg" alt="">菲比英文</button>
+</div>
+<a id="go" href="https://liff.line.me/2013400794-K95FlpAn" hidden>LINE 傳我的名片</a>
 <div id="ways" hidden>
 <button id="ig">IG</button>
 <a id="mail">郵件</a>
@@ -38,26 +47,38 @@ a{display:block;width:100%;max-width:320px;padding:16px;border-radius:12px;backg
 <button id="more">更多</button>
 </div>
 <p id="tip" role="status" hidden>連結已複製，到 IG 對話貼上</p>
-<img id="qr" src="qr.png" alt="老闆名片 QR Code" hidden>
+<img id="qr" src="qr.png" alt="QR Code" hidden>
 <script>
 // 第一次開是安裝說明；從主畫面圖示打開（網址帶 go=1）顯示傳送按鈕，按了才會開 LINE（自動跳轉在 iPhone 上可能開成網頁版登入）
 const u=new URL(location.href);
 if(u.searchParams.has('go')||navigator.standalone){
   document.getElementById('setup').hidden=true;
-  for(const i of ['go','ways','qr'])document.getElementById(i).hidden=false;
+  document.body.classList.add('on');
+  for(const i of ['pick','go','ways','qr'])document.getElementById(i).hidden=false;
 }else{
   history.replaceState(null,'',location.pathname+'?go=1');
 }
-const $=i=>document.getElementById(i),card=new URL('../hi/',location.href).href;
-const hello='你好，我是 Phoebe（林亭孜），這是我的名片：\n'+card;
-$('mail').href='mailto:?subject='+encodeURIComponent('Phoebe Lin｜林亭孜 的名片')+'&body='+encodeURIComponent(hello);
-$('sms').href='sms:?&body='+encodeURIComponent(hello);
+const $=i=>document.getElementById(i),at=p=>new URL(p,location.href).href,LIFF='https://liff.line.me/2013400794-K95FlpAn';
+const CARDS={
+  me:{go:'LINE 傳我的名片',line:LIFF,url:at('../hi/'),qr:'qr.png',title:'Phoebe Lin｜林亭孜 的名片',text:'你好，我是 Phoebe（林亭孜），這是我的名片：'},
+  school:{go:'LINE 傳菲比英文',line:LIFF+'?c=school',url:at('../school/'),qr:'qr-school.png',title:'認識菲比英文 Phoebe English',text:'這是菲比英文的介紹，歡迎看看：'}
+};
+let card,title;
+function pick(k){
+  const c=CARDS[k];card=c.url;title=c.title;
+  $('go').textContent=c.go;$('go').href=c.line;$('qr').src=c.qr;$('tip').hidden=true;$('more').textContent='更多';
+  $('mail').href='mailto:?subject='+encodeURIComponent(c.title)+'&body='+encodeURIComponent(c.text+'\n'+card);
+  $('sms').href='sms:?&body='+encodeURIComponent(c.text+'\n'+card);
+  for(const b of document.querySelectorAll('#pick button'))b.setAttribute('aria-pressed',b.dataset.c===k);
+}
+for(const b of document.querySelectorAll('#pick button'))b.onclick=()=>pick(b.dataset.c);
+pick('me');
 const copy=async()=>{try{await navigator.clipboard.writeText(card);return true}catch(e){return false}};
 // IG 不開放自動帶入文字：先複製連結，再打開 IG 私訊
 $('ig').onclick=async()=>{if(await copy())$('tip').hidden=false;setTimeout(()=>location.href='https://www.instagram.com/direct/inbox/',900)};
 // 更多：手機的分享選單（AirDrop、Messenger 等）
 $('more').onclick=async()=>{
-  if(navigator.share){try{await navigator.share({title:'Phoebe Lin｜林亭孜',url:card})}catch(e){}return}
+  if(navigator.share){try{await navigator.share({title,url:card})}catch(e){}return}
   if(await copy())$('more').textContent='已複製';
 };
 </script>
