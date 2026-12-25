@@ -529,7 +529,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s6.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/t6.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
