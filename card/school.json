@@ -8,7 +8,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/p1.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -27,7 +27,7 @@
       },
       {
        "type": "text",
-       "text": "核心理念只有一個：啟發學習動機。\n\n先有興趣，再談學習，帶著菲寶看世界。",
+       "text": "核心理念只有一個：啟發學習動機。\n\n先有興趣，再談學習，帶著菲寶看世界。\n\n邁入第九年，服務超過 2000 個家庭。",
        "wrap": true,
        "size": "sm",
        "color": "#4D5B64",
@@ -67,7 +67,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/p2.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n2.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -116,7 +116,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/p3.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n3.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -175,7 +175,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/p4.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -186,19 +186,44 @@
      "contents": [
       {
        "type": "text",
-       "text": "台南五間分校",
+       "text": "菲比英文 仁德示範校",
        "wrap": true,
        "weight": "bold",
        "size": "lg",
        "color": "#26323A"
       },
       {
-       "type": "text",
-       "text": "點校名，看新班、活動、地址和電話。",
-       "wrap": true,
-       "size": "sm",
-       "color": "#4D5B64",
-       "margin": "md"
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "台南市仁德區中正路二段824號",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%BB%81%E5%BE%B7%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF%E4%BA%8C%E6%AE%B5824%E8%99%9F"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "台南市仁德區中正路二段824號",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "導航",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
       },
       {
        "type": "box",
@@ -210,190 +235,55 @@
        "alignItems": "center",
        "action": {
         "type": "uri",
-        "label": "仁德示範校",
+        "label": "06-7003626",
+        "uri": "tel:067003626"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "06-7003626",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "撥打",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "LINE 聯絡",
+        "uri": "https://lin.ee/qKKhTw7"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "看新班活動",
         "uri": "https://phoebe-english-tutoring.vercel.app/news/rende"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "仁德示範校",
-         "weight": "bold",
-         "size": "md",
-         "color": "#26323A",
-         "flex": 0
-        },
-        {
-         "type": "text",
-         "text": "仁德區",
-         "size": "sm",
-         "color": "#4D5B64",
-         "margin": "md",
-         "flex": 1
-        },
-        {
-         "type": "text",
-         "text": "›",
-         "flex": 0,
-         "size": "xl",
-         "color": "#2E6F91"
-        }
-       ]
-      },
-      {
-       "type": "box",
-       "layout": "horizontal",
-       "margin": "md",
-       "paddingAll": "10px",
-       "cornerRadius": "10px",
-       "backgroundColor": "#E3F1F8",
-       "alignItems": "center",
-       "action": {
-        "type": "uri",
-        "label": "歸仁卓越校",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/guiren"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "歸仁卓越校",
-         "weight": "bold",
-         "size": "md",
-         "color": "#26323A",
-         "flex": 0
-        },
-        {
-         "type": "text",
-         "text": "歸仁區",
-         "size": "sm",
-         "color": "#4D5B64",
-         "margin": "md",
-         "flex": 1
-        },
-        {
-         "type": "text",
-         "text": "›",
-         "flex": 0,
-         "size": "xl",
-         "color": "#2E6F91"
-        }
-       ]
-      },
-      {
-       "type": "box",
-       "layout": "horizontal",
-       "margin": "md",
-       "paddingAll": "10px",
-       "cornerRadius": "10px",
-       "backgroundColor": "#E3F1F8",
-       "alignItems": "center",
-       "action": {
-        "type": "uri",
-        "label": "崇善育才校",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongshan"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "崇善育才校",
-         "weight": "bold",
-         "size": "md",
-         "color": "#26323A",
-         "flex": 0
-        },
-        {
-         "type": "text",
-         "text": "東區",
-         "size": "sm",
-         "color": "#4D5B64",
-         "margin": "md",
-         "flex": 1
-        },
-        {
-         "type": "text",
-         "text": "›",
-         "flex": 0,
-         "size": "xl",
-         "color": "#2E6F91"
-        }
-       ]
-      },
-      {
-       "type": "box",
-       "layout": "horizontal",
-       "margin": "md",
-       "paddingAll": "10px",
-       "cornerRadius": "10px",
-       "backgroundColor": "#E3F1F8",
-       "alignItems": "center",
-       "action": {
-        "type": "uri",
-        "label": "崇明逐夢校",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongming"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "崇明逐夢校",
-         "weight": "bold",
-         "size": "md",
-         "color": "#26323A",
-         "flex": 0
-        },
-        {
-         "type": "text",
-         "text": "東區",
-         "size": "sm",
-         "color": "#4D5B64",
-         "margin": "md",
-         "flex": 1
-        },
-        {
-         "type": "text",
-         "text": "›",
-         "flex": 0,
-         "size": "xl",
-         "color": "#2E6F91"
-        }
-       ]
-      },
-      {
-       "type": "box",
-       "layout": "horizontal",
-       "margin": "md",
-       "paddingAll": "10px",
-       "cornerRadius": "10px",
-       "backgroundColor": "#E3F1F8",
-       "alignItems": "center",
-       "action": {
-        "type": "uri",
-        "label": "勝利啟航校",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
-       },
-       "contents": [
-        {
-         "type": "text",
-         "text": "勝利啟航校",
-         "weight": "bold",
-         "size": "md",
-         "color": "#26323A",
-         "flex": 0
-        },
-        {
-         "type": "text",
-         "text": "東區",
-         "size": "sm",
-         "color": "#4D5B64",
-         "margin": "md",
-         "flex": 1
-        },
-        {
-         "type": "text",
-         "text": "›",
-         "flex": 0,
-         "size": "xl",
-         "color": "#2E6F91"
-        }
-       ]
+       }
       }
      ]
     }
@@ -402,7 +292,475 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/p5.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n5.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover"
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比英文 歸仁卓越校",
+       "wrap": true,
+       "weight": "bold",
+       "size": "lg",
+       "color": "#26323A"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "台南市歸仁區民權北路177號",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%AD%B8%E4%BB%81%E5%8D%80%E6%B0%91%E6%AC%8A%E5%8C%97%E8%B7%AF177%E8%99%9F"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "台南市歸仁區民權北路177號",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "導航",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "06-2307682",
+        "uri": "tel:062307682"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "06-2307682",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "撥打",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "LINE 聯絡",
+        "uri": "https://lin.ee/rh3tW64"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "看新班活動",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news/guiren"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n6.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover"
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比英文 崇善育才校",
+       "wrap": true,
+       "weight": "bold",
+       "size": "lg",
+       "color": "#26323A"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "台南市東區崇善路185號",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E5%96%84%E8%B7%AF185%E8%99%9F"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "台南市東區崇善路185號",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "導航",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "06-2894188",
+        "uri": "tel:062894188"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "06-2894188",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "撥打",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "LINE 聯絡",
+        "uri": "https://lin.ee/zdcaKiD"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "看新班活動",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongshan"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n7.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover"
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比英文 崇明逐夢校",
+       "wrap": true,
+       "weight": "bold",
+       "size": "lg",
+       "color": "#26323A"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "台南市東區崇明路533號",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E6%98%8E%E8%B7%AF533%E8%99%9F"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "台南市東區崇明路533號",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "導航",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "06-7034281",
+        "uri": "tel:067034281"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "06-7034281",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "撥打",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "LINE 聯絡",
+        "uri": "https://lin.ee/p8b6dZF"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "看新班活動",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongming"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n8.jpg",
+     "size": "full",
+     "aspectRatio": "1:1",
+     "aspectMode": "cover"
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "contents": [
+      {
+       "type": "text",
+       "text": "菲比英文 勝利啟航校",
+       "wrap": true,
+       "weight": "bold",
+       "size": "lg",
+       "color": "#26323A"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "台南市東區長榮路二段43號2樓",
+        "uri": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E9%95%B7%E6%A6%AE%E8%B7%AF%E4%BA%8C%E6%AE%B543%E8%99%9F2%E6%A8%93"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "台南市東區長榮路二段43號2樓",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "導航",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "margin": "md",
+       "paddingAll": "10px",
+       "cornerRadius": "10px",
+       "backgroundColor": "#E3F1F8",
+       "alignItems": "center",
+       "action": {
+        "type": "uri",
+        "label": "06-2082831",
+        "uri": "tel:062082831"
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "06-2082831",
+         "wrap": true,
+         "size": "sm",
+         "color": "#26323A",
+         "flex": 1
+        },
+        {
+         "type": "text",
+         "text": "撥打",
+         "flex": 0,
+         "size": "sm",
+         "weight": "bold",
+         "color": "#2E6F91",
+         "margin": "sm"
+        }
+       ]
+      }
+     ]
+    },
+    "footer": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "sm",
+     "contents": [
+      {
+       "type": "button",
+       "style": "primary",
+       "color": "#2E6F91",
+       "action": {
+        "type": "uri",
+        "label": "LINE 聯絡",
+        "uri": "https://lin.ee/n0yyE7a"
+       }
+      },
+      {
+       "type": "button",
+       "style": "secondary",
+       "color": "#E3F1F8",
+       "action": {
+        "type": "uri",
+        "label": "看新班活動",
+        "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "type": "bubble",
+    "hero": {
+     "type": "image",
+     "url": "https://phoebe-weekly.netlify.app/card/school/n9.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
