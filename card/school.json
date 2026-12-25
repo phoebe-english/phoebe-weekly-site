@@ -8,7 +8,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s1.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/f1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
