@@ -1,63 +1,15 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Phoebe Lin｜林亭孜</title>
-<meta name="description" content="教育創業家・Founder & CEO of Phoebe English">
-<meta property="og:title" content="Phoebe Lin｜林亭孜">
-<meta property="og:description" content="教育創業家・Empowering People Through Education.">
-<meta property="og:image" content="https://phoebe-weekly.netlify.app/card/lin-1.jpg">
-<meta name="robots" content="noindex">
-<link rel="icon" href="../my/icon.png"><link rel="apple-touch-icon" href="../my/icon.png">
-<style>
-*{box-sizing:border-box;margin:0}
-body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px 0;background:#D5E8F1;color:#26343D;font-family:-apple-system,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
-#r{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(16px,calc(50vw - 170px));scrollbar-width:none}
-#r::-webkit-scrollbar{display:none}
-article{flex:none;width:min(340px,calc(100vw - 44px));display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;scroll-snap-align:center}
-article img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.b{flex:1;padding:18px 18px 14px}
-h2{font-size:21px;margin-bottom:8px}
-.b p{white-space:pre-line;font-size:16px;line-height:1.6;color:#4B5A64}
-a{display:block;margin:0 14px 14px;padding:13px;border-radius:12px;background:#2F6F91;color:#fff;font-size:17px;font-weight:700;text-align:center;text-decoration:none}
-#d{display:flex;justify-content:center;gap:8px}
-#d i{width:8px;height:8px;border-radius:50%;background:#9FBCCB}
-#d i.on{background:#2F6F91}
-#c{width:min(340px,calc(100vw - 44px));margin:0 auto}
-[hidden]{display:none!important}
-dialog{width:100vw;height:100vh;height:100svh;max-width:none;max-height:none;padding:0;border:0;background:#D5E8F1}
-dialog video{display:block;width:100%;height:100%;object-fit:contain}
-#x{position:absolute;top:12px;right:12px;z-index:1;width:48px;height:48px;border:0;border-radius:12px;background:#2F6F91;color:#fff;font-size:24px}
-</style>
-</head>
-<body>
-<main id="r"></main>
-<div id="d" aria-hidden="true"></div>
-<a id="c" hidden></a>
-<dialog id="p" aria-label="影片"><button id="x" aria-label="關閉">✕</button><video id="v" src="../video/phoebe.mp4" poster="../video/poster.jpg" controls playsinline preload="none"></video></dialog>
-<script>
-// 聯絡按鈕：填好文字和網址就會出現在最下面，留空不顯示
-const CONTACT={label:'',url:''};
-const r=document.getElementById('r'),d=document.getElementById('d');
-const P=document.getElementById('p'),V=document.getElementById('v');
-document.getElementById('x').onclick=()=>{V.pause();P.close()};P.onclose=()=>V.pause();
-fetch('../card.json').then(x=>x.json()).then(m=>{
-  for(const b of m.contents.contents){
-    const a=document.createElement('article'),i=new Image(),t=document.createElement('div'),h=document.createElement('h2'),p=document.createElement('p');
-    i.src=b.hero.url.replace(/^.*\/card\//,'../');i.alt='';
-    h.textContent=b.body.contents[0].text;p.textContent=b.body.contents[1].text;
-    t.className='b';t.append(h,p);a.append(i,t);
-    for(const f of b.footer.contents)for(const k of f.layout==='horizontal'?f.contents:[f]){
-      const l=document.createElement('a');l.href=k.action.uri;l.textContent=k.action.label;a.append(l);
-      if(l.href.includes('/card/video/'))for(const e of [l,i]){e.style.cursor='pointer';e.onclick=q=>{q.preventDefault();P.showModal();V.play().catch(()=>{})}}
-    }
-    r.append(a);d.append(document.createElement('i'));
-  }
-  const mark=()=>{const c=r.scrollLeft+r.clientWidth/2;let n=0,min=1e9;[...r.children].forEach((e,j)=>{const x=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(x<min){min=x;n=j}});[...d.children].forEach((e,j)=>e.classList.toggle('on',j===n))};
-  r.addEventListener('scroll',mark,{passive:true});mark();
-}).catch(()=>{r.textContent='名片暫時打不開，請重新整理'});
-if(CONTACT.url){const c=document.getElementById('c');c.textContent=CONTACT.label;c.href=CONTACT.url;c.hidden=false}
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/card/my/icon.png"><title>Phoebe Lin｜林亭孜</title><meta property="og:title" content="Phoebe Lin｜林亭孜"><meta property="og:image" content="https://phoebe-weekly.netlify.app/card/hi/card-1.jpg"><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;background:#d5e7f0;color:#26323a;font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}main{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px max(20px,calc(50vw - 170px));scrollbar-width:none}main::-webkit-scrollbar{display:none}article{flex:0 0 min(340px,86vw);scroll-snap-align:center;background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;padding-bottom:14px}img{width:100%;aspect-ratio:1;display:block}.t{padding:18px 18px 14px;flex:1}h2{margin:0 0 6px;font-size:21px}p{margin:0;white-space:pre-line;color:#4d5b64}a{margin:8px 14px 0;padding:13px;border-radius:12px;background:#2e6f91;color:#fff;text-align:center;font-weight:700;text-decoration:none}a.s{background:#e3f1f8;color:#2e6f91}nav{display:flex;justify-content:center;gap:8px}i{width:8px;height:8px;border-radius:50%;background:#9dbccb}i.on{background:#2e6f91}</style></head><body><main><article><img src="card-1.jpg" alt=""><div class="t"><h2>Phoebe Lin｜林亭孜</h2><p>教育創業家
+Founder &amp; CEO of Phoebe English
+
+超過 20 年英語教學經驗，我始終相信：孩子有了學習動機，就會自己往前走。</p></div><a href="https://liff.line.me/2013400794-K95FlpAn">分享名片</a></article><article><img src="card-2.jpg" alt=""><div class="t"><h2>一路走來的 20 年</h2><p>53 秒，看我為什麼熱愛教書。
+
+2013 首屆最佳教師
+2018 菲比英文誕生
+2023 全英孔廟導覽大使
+2026 好書好物公益市集</p></div><a href="https://phoebe-weekly.netlify.app/card/video/">看影片</a></article><article><img src="card-3.jpg" alt=""><div class="t"><h2>我相信的教育</h2><p>跨界合作的雙語職業探索夏令營、全英孔廟導覽、海外遊學、讀劇學英文、小老闆理財營、好書好物公益市集。
+
+讓孩子在真實世界，找到學習的理由。</p></div><a href="https://phoebe-weekly.netlify.app/card/activities/">看歷年活動影片</a><a class=s href="https://phoebe-world.vercel.app">菲比歷險記</a></article><article><img src="card-4.jpg" alt=""><div class="t"><h2>菲比英文的教學特色</h2><p>以「啟發學習動機」為核心，帶孩子走進職業現場、走向世界，用五感探索，敢開口、有自信，把英文用在生活裡。
+
+3–18 歲全英文課程，服務 900+ 個家庭。</p></div><a href="https://phoebe-english-tutoring.vercel.app/news">菲比官網</a></article><article><img src="card-5.jpg" alt=""><div class="t"><h2>一起讓教育走出教室</h2><p>我熱衷於創業交流、跨領域合作與公益活動，希望連結企業、教育與社會資源，讓孩子有更多可能。
+
+很高興認識你，期待有機會合作。</p></div><a href="https://liff.line.me/2013400794-K95FlpAn">分享名片</a></article></main><nav></nav><script>{const m=document.querySelector('main'),n=document.querySelector('nav'),a=[...m.children];n.innerHTML=a.map(()=>'<i></i>').join('');const f=()=>{const c=m.scrollLeft+m.clientWidth/2;let b=0;a.forEach((e,i)=>{if(Math.abs(e.offsetLeft+e.offsetWidth/2-c)<Math.abs(a[b].offsetLeft+a[b].offsetWidth/2-c))b=i});[...n.children].forEach((e,i)=>e.className=i==b?'on':'')};m.addEventListener('scroll',f);f()}</script></body></html>
