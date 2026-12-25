@@ -26,16 +26,22 @@ a{display:block;margin:0 14px 14px;padding:13px;border-radius:12px;background:#2
 #d i.on{background:#2F6F91}
 #c{width:min(340px,calc(100vw - 44px));margin:0 auto}
 [hidden]{display:none!important}
+dialog{width:100vw;height:100vh;height:100svh;max-width:none;max-height:none;padding:0;border:0;background:#D5E8F1}
+dialog video{display:block;width:100%;height:100%;object-fit:contain}
+#x{position:absolute;top:12px;right:12px;z-index:1;width:48px;height:48px;border:0;border-radius:12px;background:#2F6F91;color:#fff;font-size:24px}
 </style>
 </head>
 <body>
 <main id="r"></main>
 <div id="d" aria-hidden="true"></div>
 <a id="c" hidden></a>
+<dialog id="p" aria-label="影片"><button id="x" aria-label="關閉">✕</button><video id="v" src="../video/phoebe.mp4" poster="../video/poster.jpg" controls playsinline preload="none"></video></dialog>
 <script>
 // 聯絡按鈕：填好文字和網址就會出現在最下面，留空不顯示
 const CONTACT={label:'',url:''};
 const r=document.getElementById('r'),d=document.getElementById('d');
+const P=document.getElementById('p'),V=document.getElementById('v');
+document.getElementById('x').onclick=()=>{V.pause();P.close()};P.onclose=()=>V.pause();
 fetch('../card.json').then(x=>x.json()).then(m=>{
   for(const b of m.contents.contents){
     const a=document.createElement('article'),i=new Image(),t=document.createElement('div'),h=document.createElement('h2'),p=document.createElement('p');
@@ -44,6 +50,7 @@ fetch('../card.json').then(x=>x.json()).then(m=>{
     t.className='b';t.append(h,p);a.append(i,t);
     for(const f of b.footer.contents)for(const k of f.layout==='horizontal'?f.contents:[f]){
       const l=document.createElement('a');l.href=k.action.uri;l.textContent=k.action.label;a.append(l);
+      if(l.href.includes('/card/video/'))for(const e of [l,i]){e.style.cursor='pointer';e.onclick=q=>{q.preventDefault();P.showModal();V.play().catch(()=>{})}}
     }
     r.append(a);d.append(document.createElement('i'));
   }
