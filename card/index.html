@@ -5,7 +5,7 @@
 <script>
 const LIFF_ID='2013400794-K95FlpAn',s=document.getElementById('s');
 async function share(){try{
- const m=await (await fetch(new URLSearchParams(location.search).get('c')==='school'?'school.json':'card.json')).json();
+ const m=await (await fetch(location.search.includes('school')?'school.json':'card.json')).json();
  if(!liff.isApiAvailable('shareTargetPicker')){s.textContent='請用手機 LINE 開啟';return}
  const r=await liff.shareTargetPicker([m]);
  s.textContent=r?'已送出':'還沒送出，可以再按一次';
