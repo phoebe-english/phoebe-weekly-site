@@ -8,7 +8,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n1.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -27,7 +27,7 @@
       },
       {
        "type": "text",
-       "text": "先有興趣，再談學習，帶著菲寶看世界。\n\n從小班到高三，菲比都在！\n邁入第九年，服務超過 2000 個家庭。",
+       "text": "先有興趣，再談學習，帶著菲寶看世界。\n從小班到高三，菲比都在！\n邁入第九年，服務超過 2000 個家庭。",
        "wrap": true,
        "size": "sm",
        "color": "#4D5B64",
@@ -41,34 +41,80 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
+       "type": "box",
+       "layout": "vertical",
+       "flex": 1,
+       "cornerRadius": "8px",
+       "paddingAll": "13px",
+       "backgroundColor": "#2E6F91",
        "action": {
         "type": "uri",
         "label": "看官網",
         "uri": "https://phoebe-english-tutoring.vercel.app/news"
-       }
+       },
+       "contents": [
+        {
+         "type": "text",
+         "text": "看官網",
+         "align": "center",
+         "weight": "bold",
+         "size": "md",
+         "color": "#FFFFFF"
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "活動影片",
-        "uri": "https://phoebe-weekly.netlify.app/card/activities/"
-       }
-      },
-      {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "轉傳給朋友",
-        "uri": "https://liff.line.me/2013400794-K95FlpAn?c=school"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "活動影片",
+          "uri": "https://phoebe-weekly.netlify.app/card/activities/"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "活動影片",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "轉傳給朋友",
+          "uri": "https://liff.line.me/2013400794-K95FlpAn?c=school"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "轉傳給朋友",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -77,7 +123,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/m4.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -111,10 +157,10 @@
         {
          "type": "text",
          "text": "台南市仁德區中正路二段824號",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -144,10 +190,10 @@
         {
          "type": "text",
          "text": "06-7003626",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -280,7 +326,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/m5.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s5.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -314,10 +360,10 @@
         {
          "type": "text",
          "text": "台南市歸仁區民權北路177號",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -347,10 +393,10 @@
         {
          "type": "text",
          "text": "06-2307682",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -483,7 +529,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/m6.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s6.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -517,10 +563,10 @@
         {
          "type": "text",
          "text": "台南市東區崇善路185號",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -550,10 +596,10 @@
         {
          "type": "text",
          "text": "06-2894188",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -686,7 +732,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/m7.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s7.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -720,10 +766,10 @@
         {
          "type": "text",
          "text": "台南市東區崇明路533號",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -753,10 +799,10 @@
         {
          "type": "text",
          "text": "06-7034281",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -889,7 +935,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/m8.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/s8.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -923,10 +969,10 @@
         {
          "type": "text",
          "text": "台南市東區長榮路二段43號2樓",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
@@ -956,10 +1002,10 @@
         {
          "type": "text",
          "text": "06-2082831",
-         "wrap": true,
          "size": "sm",
          "color": "#26323A",
-         "flex": 1
+         "flex": 1,
+         "adjustMode": "shrink-to-fit"
         },
         {
          "type": "text",
