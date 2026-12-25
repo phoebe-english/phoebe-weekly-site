@@ -77,7 +77,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n4.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/m4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -168,24 +168,110 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "LINE 聯絡",
-        "uri": "https://lin.ee/qKKhTw7"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#2E6F91",
+         "action": {
+          "type": "uri",
+          "label": "LINE",
+          "uri": "https://lin.ee/qKKhTw7"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "LINE",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#FFFFFF"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "官網",
+          "uri": "https://phoebe-english-tutoring.vercel.app/news/rende"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "官網",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "看新班活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/rende"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "IG",
+          "uri": "https://www.instagram.com/phoebe_english"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "IG",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "FB",
+          "uri": "https://www.facebook.com/profile.php?id=100063928332634"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "FB",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -194,7 +280,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n5.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/m5.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -285,24 +371,110 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "LINE 聯絡",
-        "uri": "https://lin.ee/rh3tW64"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#2E6F91",
+         "action": {
+          "type": "uri",
+          "label": "LINE",
+          "uri": "https://lin.ee/rh3tW64"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "LINE",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#FFFFFF"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "官網",
+          "uri": "https://phoebe-english-tutoring.vercel.app/news/guiren"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "官網",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "看新班活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/guiren"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "IG",
+          "uri": "https://www.instagram.com/phoebe_english_"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "IG",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "FB",
+          "uri": "https://www.facebook.com/profile.php?id=100063985932574"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "FB",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -311,7 +483,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n6.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/m6.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -402,24 +574,110 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "LINE 聯絡",
-        "uri": "https://lin.ee/zdcaKiD"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#2E6F91",
+         "action": {
+          "type": "uri",
+          "label": "LINE",
+          "uri": "https://lin.ee/zdcaKiD"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "LINE",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#FFFFFF"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "官網",
+          "uri": "https://phoebe-english-tutoring.vercel.app/news/chongshan"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "官網",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "看新班活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongshan"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "IG",
+          "uri": "https://www.instagram.com/phoebe_english_chongshan"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "IG",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "FB",
+          "uri": "https://www.facebook.com/profile.php?id=61590484209417"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "FB",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -428,7 +686,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n7.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/m7.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -519,24 +777,110 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "LINE 聯絡",
-        "uri": "https://lin.ee/p8b6dZF"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#2E6F91",
+         "action": {
+          "type": "uri",
+          "label": "LINE",
+          "uri": "https://lin.ee/p8b6dZF"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "LINE",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#FFFFFF"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "官網",
+          "uri": "https://phoebe-english-tutoring.vercel.app/news/chongming"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "官網",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "看新班活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/chongming"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "IG",
+          "uri": "https://www.instagram.com/phoebe_english_chongming"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "IG",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "FB",
+          "uri": "https://www.facebook.com/profile.php?id=61578181174512"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "FB",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -545,7 +889,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/n8.jpg",
+     "url": "https://phoebe-weekly.netlify.app/card/school/m8.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -636,24 +980,110 @@
      "spacing": "sm",
      "contents": [
       {
-       "type": "button",
-       "style": "primary",
-       "color": "#2E6F91",
-       "action": {
-        "type": "uri",
-        "label": "LINE 聯絡",
-        "uri": "https://lin.ee/n0yyE7a"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#2E6F91",
+         "action": {
+          "type": "uri",
+          "label": "LINE",
+          "uri": "https://lin.ee/n0yyE7a"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "LINE",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#FFFFFF"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "官網",
+          "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "官網",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       },
       {
-       "type": "button",
-       "style": "secondary",
-       "color": "#E3F1F8",
-       "action": {
-        "type": "uri",
-        "label": "看新班活動",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
-       }
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "IG",
+          "uri": "https://www.instagram.com/phoebe_english_shengli"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "IG",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "flex": 1,
+         "cornerRadius": "8px",
+         "paddingAll": "13px",
+         "backgroundColor": "#E3F1F8",
+         "action": {
+          "type": "uri",
+          "label": "FB",
+          "uri": "https://www.facebook.com/profile.php?id=61590438851932"
+         },
+         "contents": [
+          {
+           "type": "text",
+           "text": "FB",
+           "align": "center",
+           "weight": "bold",
+           "size": "md",
+           "color": "#2E6F91"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
