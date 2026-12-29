@@ -1,0 +1,4 @@
+# Only for https://card.phoebe-english.net : open the boss card at the home page.
+# weekly.phoebe-english.net and the netlify.app URLs are not affected (host-specific rule).
+https://card.phoebe-english.net/  https://card.phoebe-english.net/card/hi/  302!
+http://card.phoebe-english.net/   https://card.phoebe-english.net/card/hi/  302!
