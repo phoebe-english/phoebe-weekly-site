@@ -431,7 +431,7 @@ footer .sign img{height:26px;width:auto;display:block}
     </div>
     <div class="pw-sub">
       <div><b>每週六，新的一期寄到你的信箱</b><span>留個 email 就好。沒有廣告，隨時可以退訂。</span></div>
-      <a href="https://phoebe-weekly.netlify.app/#subscribe" target="_top">訂閱菲比小週報</a>
+      <a href="https://weekly.phoebe-english.net/#subscribe" target="_top">訂閱菲比小週報</a>
     </div>
 
     <footer>
@@ -660,7 +660,7 @@ function render(){
   document.getElementById("st-play").onclick = playLesson;
   /* PF_MEDIA 每週一句菲比家族動畫：影音站有 week-N 的封面就換成動畫；讀不到（例如在 claude.ai 預覽）或影片壞掉就維持原本的字卡朗讀 */
   (function(){ if (typeof ph === "undefined" || !ph || !/^\d+$/.test(String(ph.week))) return;
-    const base = "https://phoebe-weekly-media.netlify.app/", wk = String(ph.week);
+    const base = "https://media.phoebe-english.net/", wk = String(ph.week);
     const probe = new Image();
     probe.onload = () => { const st = document.getElementById("stage"); if(!st) return;
       const keep = st.innerHTML;

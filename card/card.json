@@ -8,7 +8,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/hi/card-1.jpg",
+     "url": "https://card.phoebe-english.net/card/hi/card-1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -57,7 +57,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/hi/card-2.jpg",
+     "url": "https://card.phoebe-english.net/card/hi/card-2.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -96,7 +96,7 @@
        "action": {
         "type": "uri",
         "label": "看影片",
-        "uri": "https://phoebe-weekly.netlify.app/card/video/"
+        "uri": "https://card.phoebe-english.net/card/video/"
        }
       }
      ]
@@ -106,7 +106,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/hi/card-3.jpg",
+     "url": "https://card.phoebe-english.net/card/hi/card-3.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -145,7 +145,7 @@
        "action": {
         "type": "uri",
         "label": "看歷年活動影片",
-        "uri": "https://phoebe-weekly.netlify.app/card/activities/"
+        "uri": "https://card.phoebe-english.net/card/activities/"
        }
       },
       {
@@ -155,7 +155,7 @@
        "action": {
         "type": "uri",
         "label": "菲比歷險記",
-        "uri": "https://phoebe-world.vercel.app"
+        "uri": "https://world.phoebe-english.net"
        }
       }
      ]
@@ -165,7 +165,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/hi/card-4.jpg",
+     "url": "https://card.phoebe-english.net/card/hi/card-4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -204,7 +204,7 @@
        "action": {
         "type": "uri",
         "label": "菲比官網",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news"
+        "uri": "https://phoebe-english.net/news"
        }
       }
      ]
@@ -214,7 +214,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/hi/card-5.jpg",
+     "url": "https://card.phoebe-english.net/card/hi/card-5.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"

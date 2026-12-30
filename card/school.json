@@ -8,7 +8,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/f1.jpg",
+     "url": "https://card.phoebe-english.net/card/school/f1.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -50,7 +50,7 @@
        "action": {
         "type": "uri",
         "label": "看官網",
-        "uri": "https://phoebe-english-tutoring.vercel.app/news"
+        "uri": "https://phoebe-english.net/news"
        },
        "contents": [
         {
@@ -78,7 +78,7 @@
          "action": {
           "type": "uri",
           "label": "活動影片",
-          "uri": "https://phoebe-weekly.netlify.app/card/activities/"
+          "uri": "https://card.phoebe-english.net/card/activities/"
          },
          "contents": [
           {
@@ -123,7 +123,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s4.jpg",
+     "url": "https://card.phoebe-english.net/card/school/s4.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -251,7 +251,7 @@
          "action": {
           "type": "uri",
           "label": "官網",
-          "uri": "https://phoebe-english-tutoring.vercel.app/news/rende"
+          "uri": "https://phoebe-english.net/news/rende"
          },
          "contents": [
           {
@@ -326,7 +326,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s5.jpg",
+     "url": "https://card.phoebe-english.net/card/school/s5.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -454,7 +454,7 @@
          "action": {
           "type": "uri",
           "label": "官網",
-          "uri": "https://phoebe-english-tutoring.vercel.app/news/guiren"
+          "uri": "https://phoebe-english.net/news/guiren"
          },
          "contents": [
           {
@@ -529,7 +529,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/u6.jpg",
+     "url": "https://card.phoebe-english.net/card/school/u6.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -657,7 +657,7 @@
          "action": {
           "type": "uri",
           "label": "官網",
-          "uri": "https://phoebe-english-tutoring.vercel.app/news/chongshan"
+          "uri": "https://phoebe-english.net/news/chongshan"
          },
          "contents": [
           {
@@ -732,7 +732,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s7.jpg",
+     "url": "https://card.phoebe-english.net/card/school/s7.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -860,7 +860,7 @@
          "action": {
           "type": "uri",
           "label": "官網",
-          "uri": "https://phoebe-english-tutoring.vercel.app/news/chongming"
+          "uri": "https://phoebe-english.net/news/chongming"
          },
          "contents": [
           {
@@ -935,7 +935,7 @@
     "type": "bubble",
     "hero": {
      "type": "image",
-     "url": "https://phoebe-weekly.netlify.app/card/school/s8.jpg",
+     "url": "https://card.phoebe-english.net/card/school/s8.jpg",
      "size": "full",
      "aspectRatio": "1:1",
      "aspectMode": "cover"
@@ -1063,7 +1063,7 @@
          "action": {
           "type": "uri",
           "label": "官網",
-          "uri": "https://phoebe-english-tutoring.vercel.app/news/shengli"
+          "uri": "https://phoebe-english.net/news/shengli"
          },
          "contents": [
           {

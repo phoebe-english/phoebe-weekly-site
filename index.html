@@ -373,7 +373,7 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
       <p>身邊有家長也在找可以陪孩子讀的東西嗎？把網址傳給他就好，不用註冊也讀得到。</p>
       <div class="share-row">
         <button type="button" id="copy-link">複製網址</button>
-        <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fphoebe-weekly.netlify.app%2F" target="_blank" rel="noopener">用 LINE 傳給朋友</a>
+        <a href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fweekly.phoebe-english.net%2F" target="_blank" rel="noopener">用 LINE 傳給朋友</a>
         <a href="https://www.instagram.com/phoebe.weekly/" target="_blank" rel="noopener">追蹤 IG</a>
       </div>
     </div>
@@ -419,7 +419,7 @@ footer img{height:28px; width:auto; opacity:.75; margin-bottom:14px}
 
   var cp = document.getElementById('copy-link');
   if (cp) cp.addEventListener('click', function(){
-    var url = 'https://phoebe-weekly.netlify.app/';
+    var url = 'https://weekly.phoebe-english.net/';
     var done = function(){ cp.textContent = '已複製 ✓'; setTimeout(function(){ cp.textContent='複製網址'; }, 2000); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(done, function(){});
